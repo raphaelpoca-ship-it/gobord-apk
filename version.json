@@ -1,9 +1,9 @@
 {
- "versionCode": 9,
- "versionName": "1.8",
+ "versionCode": 10,
+ "versionName": "1.9",
  "sizes": {
-  "GO-BORD-client.apk": 144020,
-  "GO-BORD-Pro-chauffeur.apk": 144944,
-  "GO-BORD-Gestion.apk": 144952
+  "GO-BORD-client.apk": 124584,
+  "GO-BORD-Pro-chauffeur.apk": 125528,
+  "GO-BORD-Gestion.apk": 125520
  }
 }
